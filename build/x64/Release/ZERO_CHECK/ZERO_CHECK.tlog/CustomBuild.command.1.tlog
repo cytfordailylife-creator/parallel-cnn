@@ -1,0 +1,10 @@
+^D:\CODEC\VSCODECPP\BINGXING\PARALLEL-CNN\BUILD\CMAKEFILES\F68FF0EB944F6A9CAF5934E8FAD8A217\GENERATE.STAMP.RULE
+setlocal
+D:\Programs\mingw\bin\cmake.exe -SD:/codeC/vscodecpp/bingxing/parallel-cnn -BD:/codeC/vscodecpp/bingxing/parallel-cnn/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/codeC/vscodecpp/bingxing/parallel-cnn/build/ParallelCNN.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

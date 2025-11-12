@@ -1,0 +1,23 @@
+# CMake generation dependency list for this directory.
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeCXXInformation.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeCommonLanguageInclude.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeGenericSystem.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeInitializeConfigs.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeLanguageInformation.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeParseImplicitLinkInfo.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeRCInformation.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeSystemSpecificInformation.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/CMakeSystemSpecificInitialize.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/Compiler/MSVC-CXX.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/FindOpenMP.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/FindPackageHandleStandardArgs.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/FindPackageMessage.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/Platform/Windows-MSVC-CXX.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/Platform/Windows-MSVC.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/Platform/Windows.cmake
+D:/Programs/mingw/share/cmake-3.23/Modules/Platform/WindowsPaths.cmake
+D:/codeC/vscodecpp/bingxing/parallel-cnn/CMakeLists.txt
+D:/codeC/vscodecpp/bingxing/parallel-cnn/build/CMakeFiles/3.23.0/CMakeCXXCompiler.cmake
+D:/codeC/vscodecpp/bingxing/parallel-cnn/build/CMakeFiles/3.23.0/CMakeRCCompiler.cmake
+D:/codeC/vscodecpp/bingxing/parallel-cnn/build/CMakeFiles/3.23.0/CMakeSystem.cmake

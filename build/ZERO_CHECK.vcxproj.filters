@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\codeC\vscodecpp\bingxing\parallel-cnn\build\CMakeFiles\f68ff0eb944f6a9caf5934e8fad8a217\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C6CBCA6A-3245-3576-8A63-4D2FE29D1037}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

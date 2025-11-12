@@ -1,0 +1,3 @@
+D:/codeC/vscodecpp/bingxing/parallel-cnn/build/CMakeFiles/parallel_cnn.dir
+D:/codeC/vscodecpp/bingxing/parallel-cnn/build/CMakeFiles/ALL_BUILD.dir
+D:/codeC/vscodecpp/bingxing/parallel-cnn/build/CMakeFiles/ZERO_CHECK.dir

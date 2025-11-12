@@ -1,0 +1,3 @@
+D:\codeC\vscodecpp\bingxing\parallel-cnn\src\main.cpp;D:\codeC\vscodecpp\bingxing\parallel-cnn\build\parallel_cnn.dir\Release\main.obj
+D:\codeC\vscodecpp\bingxing\parallel-cnn\src\conv_serial.cpp;D:\codeC\vscodecpp\bingxing\parallel-cnn\build\parallel_cnn.dir\Release\conv_serial.obj
+D:\codeC\vscodecpp\bingxing\parallel-cnn\src\conv_openmp.cpp;D:\codeC\vscodecpp\bingxing\parallel-cnn\build\parallel_cnn.dir\Release\conv_openmp.obj

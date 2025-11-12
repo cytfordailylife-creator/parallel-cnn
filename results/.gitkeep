@@ -1,0 +1,7 @@
+# This directory will store performance test results
+# 
+# Example files that may be generated here:
+# - performance_results.txt
+# - benchmark_data.csv
+# - speedup_charts.png
+# - profiling_reports/
